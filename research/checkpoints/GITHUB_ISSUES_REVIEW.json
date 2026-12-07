@@ -1,71 +1,79 @@
 {
   "schema_version": 1,
-  "review_id": "NXB-RPT-0005",
-  "last_review_date": "2026-11-23",
-  "scope": "bounded_account_owner_review",
+  "review_id": "NXB-RPT-0006",
+  "last_review_date": "2026-12-07",
+  "scope": "bounded_account_issue_review_separate_from_hourly_contract_000_rotation",
   "account_owner": "AGI144348Outlook",
-  "source_search": "user:AGI144348Outlook is:issue updated:>=2026-11-16 plus scoped repository issue searches",
-  "repositories_content_reviewed": 7,
-  "issues_body_and_comments_reviewed": 11,
-  "neon_catalog_upserts": 0,
-  "neon_status": "DEFAULT_BRANCH_SCHEMA_ABSENT__MIGRATION_AWAITING_APPROVAL__2026-11-23",
-  "reviewed_issues": [
-    [
-      "Echo_Green_Future",
-      [
-        492
-      ]
-    ],
-    [
-      "Lhea-Tema",
-      [
-        2
-      ]
-    ],
-    [
-      "AGI_Symbolic_Kernel",
-      [
-        2
-      ]
-    ],
+  "discovery": {
+    "installed_repository_records_surfaced": 35,
+    "issue_query": "user:AGI144348Outlook is:issue updated:>=2026-11-23",
+    "recent_issue_records_returned": 17,
+    "discovery_is_exhaustive": false
+  },
+  "coverage": {
+    "repositories_reviewed": 4,
+    "public_repositories_reviewed": 2,
+    "private_repositories_reviewed": 2,
+    "issue_bodies_reviewed": 23,
+    "comment_threads_reviewed": 6,
+    "comments_read": 15,
+    "no_comment_issues": 17,
+    "coverage_is_account_wide_exhaustive": false
+  },
+  "reviewed_public_sources": [
     [
       "NexusBoard",
       [
-        4,
-        2,
-        7
+        7,
+        10
       ]
     ],
     [
-      "Open_Diagram",
+      "Echo_Green_Future",
       [
-        13,
-        15
-      ]
-    ],
-    [
-      "Group_Canvas",
-      [
-        13
-      ]
-    ],
-    [
-      "RESTRICTED_SOURCE",
-      [
-        null,
-        null
+        454,
+        478,
+        484,
+        490,
+        492
       ]
     ]
   ],
-  "private_references_in_public_checkpoint": "two private issue bodies and comment threads reviewed; source numbers and content intentionally omitted",
-  "next_focus": [
-    "Newly updated owner issues after 2026-11-23",
-    "NexusBoard #3 #5 #8 governance and runtime proof",
-    "Open_Diagram #14 evidence bookshelf and graph-source contracts",
-    "Echo_Green_Future #478 exact parser source reproducibility",
-    "Neon documentation_catalog default-branch migration authorization and actual deployment"
+  "reviewed_restricted_sources": [
+    {
+      "repository_alias": "RESTRICTED_REPOSITORY_A",
+      "issue_count": 15,
+      "issue_numbers_withheld": true,
+      "source_content_copied_to_public": false
+    },
+    {
+      "repository_alias": "RESTRICTED_REPOSITORY_B",
+      "issue_count": 1,
+      "issue_numbers_withheld": true,
+      "source_content_copied_to_public": false
+    }
   ],
-  "coverage_limit": "11 issue bodies and comment collections in seven repositories; not exhaustive; owner issue query plus targeted repo search; private references suppressed",
-  "report_url": "https://github.com/AGI144348Outlook/NexusBoard/blob/main/research/reports/NXB-RPT-0005-20261123-issue-review.md",
-  "previous_review_id": "NXB-RPT-0004"
+  "reviewed_comment_threads": [
+    "NexusBoard#7",
+    "Echo_Green_Future#454",
+    "Echo_Green_Future#478",
+    "Echo_Green_Future#484",
+    "Echo_Green_Future#490",
+    "Echo_Green_Future#492"
+  ],
+  "neon_catalog_upserts": 0,
+  "neon_status": "BLOCKED_DEFAULT_BRANCH_DOCUMENTATION_CATALOG_SCHEMA_ABSENT",
+  "tests_run_this_review": 0,
+  "application_changes": 0,
+  "next_focus": [
+    "Issues updated after 2026-12-07 outside the hourly 20-repository roster",
+    "NexusBoard AR SkillBlock Office typed capability and authorization boundaries",
+    "Mashet grammar/SIR to MCP primitive binding and evidence receipt semantics",
+    "Restricted estate-system adapter study in access-controlled storage only",
+    "New Mashet relational semantics and Algorithm-000 research issue series",
+    "Neon documentation_catalog schema approval, deployment, and access-control verification"
+  ],
+  "coverage_limit": "23 issue bodies in four repositories; 15 comments in six threads; 35 installed-repository records surfaced; sample is not exhaustive; restricted source identities omitted.",
+  "report_url": "https://github.com/AGI144348Outlook/NexusBoard/blob/main/research/reports/NXB-RPT-0006-20261207-issue-review.md",
+  "previous_review_id": "NXB-RPT-0005"
 }
